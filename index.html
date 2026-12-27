@@ -26,35 +26,36 @@
 
   <h1>Privacy Policy</h1>
   <h2>القراءات العشر – Ten Qiraah</h2>
-  <p class="last-updated">Last updated: December 19, 2026</p>
+  <p class="last-updated">Last updated: December 27, 2026</p>
 
   <div class="arabic">
     <strong>سياسة الخصوصية – القراءات العشر</strong><br/><br/>
-    تطبيق القراءات العشر لا يجمع أي بيانات شخصية ولا يطلب تسجيل حساب.
+    لا يطلب التطبيق تسجيل حساب، وليس له خوادم تجمع بياناتك.
     يعرض التطبيق إعلانات من Google AdMob في الصفحات الرئيسية فقط، ولا تظهر أثناء التلاوة أو قراءة المصحف.
     قد تستخدم Google معرّف الإعلانات في جهازك وبيانات تقنية عامة لعرض الإعلانات وقياسها.
-    يستخدم التطبيق الميكروفون فقط لميزة التعرف على الصوت لمطابقة التلاوة القرآنية محلياً على الجهاز.
-    لا يتم إرسال أي صوت أو بيانات إلى خوادم خارجية.
-    يقوم التطبيق بتشغيل الملفات الصوتية القرآنية عبر الإنترنت من خوادم موثوقة باستخدام بروتوكول HTTPS الآمن.
-    جميع البيانات (الإعدادات، التقدم، المفضلة) تُحفظ محلياً على جهازك فقط.
+    يستخدم التطبيق الميكروفون فقط لميزة متابعة التلاوة بالصوت، وبعد موافقتك.
+    تحوّل خدمة التعرف على الكلام في هاتفك (غالباً من Google) صوتك إلى نص، وقد ترسله عبر الإنترنت لمعالجته.
+    التطبيق نفسه لا يسجّل صوتك ولا يحفظه.
+    تُحمّل التلاوات والنصوص والخطوط من مواقع أخرى عبر اتصال HTTPS مشفّر، ويصل إليها عنوان IP الخاص بك.
+    تُحفظ الإعدادات والتقدم والمفضلة على جهازك، وقد ينسخها Android احتياطياً إلى حسابك في Google إن كان النسخ الاحتياطي مفعّلاً.
   </div>
 
   <h2>1. Overview</h2>
   <p>
     <strong>القراءات العشر (Ten Qiraah)</strong> is a Quran recitation app developed by
     Suleiman Darwish. This policy explains what data the app accesses, why, and how it is used.
-    We are committed to protecting your privacy. <strong>We do not collect or store any
-    personal information ourselves.</strong> The app shows ads from Google AdMob, which
-    processes some device data as described in section 5.
+    We are committed to protecting your privacy. <strong>We have no accounts and no servers, and we do not
+    receive or store your personal information ourselves.</strong> The app shows ads from Google AdMob, which
+    processes some device data, and it relies on other services listed in section 5.
   </p>
 
-  <h2>2. Data We Do NOT Collect</h2>
-  <p>This app does <strong>not</strong> collect:</p>
+  <h2>2. Data We Do Not Receive</h2>
+  <p>We, the developer, do <strong>not</strong> receive:</p>
   <ul>
     <li>Names, email addresses, or any account information</li>
-    <li>Location data</li>
-    <li>Audio recordings or voice data</li>
-    <li>Usage analytics or crash reports</li>
+    <li>Your precise location (Google may estimate a general area from your IP address for ads)</li>
+    <li>Audio recordings or voice data (see Microphone below for how speech is processed)</li>
+    <li>Usage analytics or crash reports from the app itself (the Google ads software collects some, see section 5)</li>
     <li>Any data transmitted to our own servers (the app has none)</li>
   </ul>
 
@@ -64,16 +65,25 @@
   <p>
     Used exclusively for the <strong>voice recognition / recitation matching</strong> feature,
     which allows users to recite Quran and have the app highlight the matching ayah.
-    Audio is processed entirely <strong>on-device</strong> using Android's built-in speech
-    recognition. No audio is recorded, stored, or transmitted to any server.
-    This permission is only active while the user explicitly starts voice recognition.
+    Your speech is turned into text by the <strong>speech recognition service on your phone</strong>
+    (usually provided by Google). Depending on your phone and its settings, that service
+    <strong>may send your voice over the internet</strong> to its provider to process it, under
+    the provider's own privacy policy (for Google:
+    <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>).
+  </p>
+  <p>
+    The app itself does not record or store your voice; it only uses the recognised text,
+    on your device, to follow your recitation. From version 1.1.5, the app explains this and asks for your
+    agreement before the first use. The microphone is only used while you have voice
+    recognition switched on, and you can withdraw the permission in Android's settings.
   </p>
 
   <h3>Internet (INTERNET)</h3>
   <p>
-    Used to stream Quran audio files from trusted third-party recitation servers
-    (e.g. mp3quran.net, everyayah.com). All connections use <strong>HTTPS</strong> (encrypted).
-    No personal data is included in these requests — only the audio file URL is fetched.
+    Used to load recitations, Quran text, verse timings, athkar audio and fonts from the
+    services listed in section 5, and to show ads. These connections use
+    <strong>HTTPS</strong> (encrypted). The app does not add your name or any account
+    details to these requests.
   </p>
 
   <h3>Storage / Files</h3>
@@ -91,27 +101,36 @@
 
   <h2>4. Local Data Storage</h2>
   <p>
-    The app stores the following data <strong>locally on your device only</strong>:
+    The app stores the following data <strong>on your device</strong>:
   </p>
   <ul>
     <li>App settings and preferences (font size, theme, selected reciter)</li>
     <li>Listening progress and bookmarks</li>
-    <li>Downloaded audio file references</li>
+    <li>Downloaded recitations and the matching Quran text and timings</li>
   </ul>
   <p>
-    This data never leaves your device. It is deleted when you uninstall the app.
+    The app does not send this data to us. If backup is switched on in your phone's settings,
+    Android may copy settings, progress and bookmarks to your own Google account (downloaded
+    recitations are not included). Uninstalling the app deletes the data on your device; you
+    can delete the backup in your Google account.
   </p>
 
   <h2>5. Third-Party Services</h2>
   <p>
-    The app streams audio from the following public Quran audio servers. These servers
-    may log standard HTTP access logs (IP address, timestamp, file requested) as part
-    of normal server operation. We have no control over these logs.
+    The app loads content from the following services. Like any website, they receive your
+    IP address and the address of the file requested, and may keep access logs. We have no
+    control over these logs.
   </p>
   <ul>
-    <li><a href="https://mp3quran.net">mp3quran.net</a></li>
-    <li><a href="https://everyayah.com">everyayah.com</a></li>
-    <li><a href="https://server.mp3quran.net">server.mp3quran.net</a></li>
+    <li><a href="https://www.mp3quran.net">mp3quran.net</a> (recitations and verse timings)</li>
+    <li><a href="https://quranicaudio.com">quranicaudio.com</a> (recitations)</li>
+    <li><a href="https://www.nquran.com">nquran.com</a> (recitations)</li>
+    <li><a href="https://everyayah.com">everyayah.com</a> (single verses in athkar and duas)</li>
+    <li><a href="https://www.hisnmuslim.com">hisnmuslim.com</a> (athkar audio)</li>
+    <li><a href="https://alquran.cloud">alquran.cloud</a> (Quran text)</li>
+    <li><a href="https://quran.foundation">Quran Foundation / quran.com</a> (word timings)</li>
+    <li><a href="https://www.jsdelivr.com">jsDelivr</a> and <a href="https://github.com">GitHub</a> (Quran text of other riwayat)</li>
+    <li><a href="https://fonts.google.com">Google Fonts</a> (fonts)</li>
   </ul>
   <h3>Advertising: Google AdMob</h3>
   <p>
@@ -139,7 +158,7 @@
   <h2>6. Children's Privacy</h2>
   <p>
     The app is meant for a general audience and does not knowingly collect personal
-    data from children under the age of 13. We collect no personal data ourselves, and
+    data from children under the age of 13. We receive no personal data ourselves, and
     the ads the app requests are limited to content rated for general audiences.
   </p>
 
